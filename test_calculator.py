@@ -8,3 +8,6 @@ def test_add_negative():
 
 def test_add_zero():
     assert add(5, 0) == 5
+
+def test_add_two_positive():
+    assert add(10, 20) == 30
